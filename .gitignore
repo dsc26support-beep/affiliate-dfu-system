@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+.env.local
+*.key
+*.pem
+client_secret*.json
+service-account*.json
+credentials.json
+
+# Apps Script local sync
+.clasp.json
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Build / deploy
+dist/
+.wrangler/
