@@ -1,11 +1,11 @@
 # Phase 2 — Approval path
 
 Date: 2026-08-11 · Niche: #1, clinical equipment & ergonomics for practising dentists
-Jurisdiction: Pacific (specific country outstanding — see H-013)
+Jurisdiction: **Kiribati**, no offshore bank account (answered 2026-08-11)
 
 ## Verdict
 
-**Gate 1 (payout): AT RISK — country-dependent, possibly blocking.**
+**Gate 1 (payout): CONDITIONALLY CLEARED — one narrow rail found. See `decisions/0004`.**
 **Gate 2 (regulator): PARTIALLY CLEARED — no prohibition found, but rules are thin.**
 **Gate 3 (programs): FAILS AS ORIGINALLY CONCEIVED — passes in modified form.**
 
@@ -72,29 +72,38 @@ of eleven years can answer it.
 
 ---
 
-## Gate 1 — Payout. The real constraint
+## Gate 1 — Payout. Resolved, narrowly
 
-Nothing else matters if commissions cannot be received, and this is the weakest link.
+Operator is in **Kiribati with no offshore account** — the hardest of the cases considered.
+Full analysis and sources in [`decisions/0004`](decisions/0004-payout-rail-kiribati.md).
 
-| Rail | Status |
-|---|---|
-| Payoneer | Supports **Fiji**. **Kiribati not found** in supported lists. `ESTIMATE` |
-| Wise | Restricted or unsupported for business use in both Fiji and Kiribati. Fiji transfers exist via M-PAiSA mobile money only. `ESTIMATE` |
-| PayPal | Operates in both. **Withdrawal** is the constraint — Fiji reportedly requires a locally-issued Visa card or a US bank account. `ESTIMATE` |
-| Amazon Associates | Bank transfer, gift card, or cheque. International direct deposit needs a **US, UK or Eurozone** account. `VERIFIED` |
-| ShareASale | Country block list does **not** include Fiji, Kiribati or PNG — but **does** include Vanuatu. So the Pacific is not blanket-excluded. `VERIFIED` — https://help.shareasale.com/hc/en-us/articles/7636688162967-Unsupported-Affiliate-Countries |
+**Ruled out:** Payoneer (Oceania support covers AU, Fiji, NZ, PNG — not Kiribati), Wise
+(restricted), CJ Affiliate (no bank transfers outside the US, and no Payoneer fallback
+here), PayPal (withdrawal needs a local Visa card or US account).
 
-**Reading.** Fiji is workable via Payoneer. Kiribati may not be, and no confirmed rail was
-found for it. The decisive question is not the country of registration but **whether the
-operator holds or can open a bank account outside the Pacific** — an Australian, NZ, US or
-UK account collapses this entire problem, and is common among Pacific-based clinicians.
-That question is H-013 and it now gates the phase.
+**The rail that works:** ANZ Bank (Kiribati) accepts inbound international telegraphic
+transfers, SWIFT `BKIRKIKIXXX`. Kiribati's currency is AUD, so settlement is in a major
+currency. `VERIFIED`.
 
-**Also `VERIFIED` and immediately actionable:** ShareASale requires a business email on the
-site's own domain — a Gmail address will not be accepted. This raises the priority of
-buying the domain (H-003) and means an email address on it is required, not optional.
+**The network that fits it:** **Awin**, which routes international payments over SWIFT
+specifically for banks outside the currency region, and is documented as materially better
+than CJ for publishers outside major markets. Awin also owns ShareASale, where the verified
+Thalamus $30/month lifetime recurring programme sits. `VERIFIED`.
 
----
+**Amazon deprioritised.** Cheques post internationally but carry a **$15 fee per cheque**
+on a $100 threshold, before ANZ clearing costs, on an instrument taking weeks to clear.
+Combined with the three-sales-in-180-days clause, it is a poor first application.
+
+**The fee trap.** Inward telegraphic transfer plus intermediary SWIFT deductions run an
+estimated AUD 10–30 per transfer. Against a $50 threshold that is up to a 50% haircut.
+**Set thresholds as high as each network allows and withdraw infrequently.**
+
+**Still conditional.** Awin publishes no country list and eligibility appears only at
+signup, so this is **NOT VERIFIED — REQUIRES HUMAN TESTING** (H-015). It is the one thing
+that must be tested before any page is written.
+
+Also `VERIFIED` and actionable: ShareASale requires a business email on the site's own
+domain and rejects Gmail. Raises the priority of H-003.
 
 ## Gate 2 — Regulator
 
@@ -121,10 +130,14 @@ would import that regulator's stricter rules. Added as H-013.
 Two viable programmes that accept the operator, pay through an available rail, and clear
 the regulator.
 
-**Currently: 1.5 of 2.** Thalamus and the dental-lab B2B programme both have verified
-recurring terms and neither sits in a ShareASale-blocked country. But neither has been
-confirmed to accept a Pacific-based applicant, and the payout rail is unresolved. The gate
-is **not yet cleared** — and per the plan, no site code begins until it is.
+**Currently: 1.5 of 2, pending one signup test.** Thalamus (ShareASale/Awin) and the
+dental-lab B2B programme both have verified recurring terms, and Kiribati is not on
+ShareASale's block list. The payout rail now has an identified route (Awin over SWIFT to
+ANZ Kiribati) but it is unconfirmed for a Kiribati resident.
+
+The gate clears the moment H-015 succeeds. If Awin rejects Kiribati, the fallback is direct
+merchant partnerships paying by wire, which do not depend on any network's country policy —
+and which H-014 already tests.
 
 The fallback (#3, bruxism/TMJ) is not triggered. Gate 3 failed on the equipment thesis,
 not on the niche, and the corrected strategy is stronger than the original.
@@ -133,12 +146,14 @@ not on the niche, and the corrected strategy is stronger than the original.
 
 - Whether loupe manufacturers run unpublished direct partnerships → H-014
 - Full contents of the Fiji Dental Council code → H-013
-- Payoneer eligibility for Kiribati specifically → H-013
+- Whether Awin accepts Kiribati-resident applicants → H-015, decides the phase
+- Actual ANZ Kiribati inward transfer fees → H-015
 - Whether Thalamus and the lab programme accept Pacific applicants → requires application
 - Every payout claim above is `ESTIMATE` until the operator attempts account creation.
   **NOT VERIFIED — REQUIRES HUMAN TESTING.**
 
 ## Next
 
-Phase 3 is blocked until H-013 resolves. It is a single question about banking, and it
-determines whether this project is viable in its current form.
+Phase 3 is blocked on **H-015**: attempt an Awin registration and confirm Kiribati is
+selectable. That single test decides whether the network route works or whether the project
+runs entirely on direct merchant partnerships.

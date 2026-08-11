@@ -9,21 +9,24 @@ Status: `BLOCKING` (work is stopped) · `SOON` (needed next phase) · `LATER` ·
 
 ## BLOCKING
 
-### H-013 — Confirm country, regulator, and above all your banking access
+### H-015 — Attempt an Awin registration and confirm Kiribati is selectable
 **Blocks:** Phase 3 (everything)
-**Effort:** ~30 minutes
+**Effort:** ~30 minutes · **Cost:** small refundable signup deposit (Awin charges ~$5/£5, refunded on first payment)
 
-Three questions, in order of how much they matter:
+This is the single test that decides the project's shape. Awin publishes no country list —
+eligibility only appears during signup. Start a registration and check whether Kiribati is
+selectable as your country, and which payout methods it then offers.
 
-1. **Do you hold, or can you open, a bank account outside the Pacific** — Australian, NZ,
-   US or UK? This is the decisive one. Such an account collapses the entire payout problem
-   and makes every programme reachable. Without one, and if you are in Kiribati rather than
-   Fiji, no confirmed rail was found and the business model may not be workable as designed.
-2. **Which country holds your registration**, exactly? Payoneer supports Fiji; Kiribati was
-   not found in its supported list. ShareASale blocks Vanuatu but not Fiji, Kiribati or PNG.
-3. **Do you hold registration in a second jurisdiction?** A UK, Australian or NZ
-   registration would import that regulator's stricter advertising rules regardless of
-   where you practise.
+Do this **after** H-003 (domain + email on it), because Awin and ShareASale both want a
+real site and a domain email address, not Gmail.
+
+While you are at it, ask ANZ Kiribati what an **inward** telegraphic transfer costs — fee
+per transfer, and whether intermediary banks deduct on top. That number sets how high the
+payout thresholds should go.
+
+**If Awin accepts Kiribati:** gate 1 clears and Phase 3 starts.
+**If it does not:** not fatal — the project runs on direct merchant partnerships paying by
+wire instead, which is what H-014 already tests. Tell me either way and I will adjust.
 
 ### H-014 — Email two loupe manufacturers about direct partnership
 **Blocks:** nothing, but materially improves the monetisation picture
@@ -104,5 +107,10 @@ history and inbound links. Best done once the niche is chosen.
 Answered. Recorded in `docs/00-brief.md` §3; drove `docs/01-research.md`.
 
 ### H-012 — Confirm licensing jurisdiction ✅ 2026-08-11
-Answered: Pacific region. Superseded by H-013, which narrows to the specific country and
-the banking question that actually governs viability.
+Answered: Pacific region.
+
+### H-013 — Confirm country, regulator and banking access ✅ 2026-08-11
+Answered: **Kiribati, no offshore bank account and unlikely to obtain one.** The hardest
+case considered. Drove `decisions/0004`: Payoneer, Wise, CJ and PayPal are all unavailable
+or unusable; the working rail is Awin over SWIFT to ANZ Kiribati. Verification moved to
+H-015.

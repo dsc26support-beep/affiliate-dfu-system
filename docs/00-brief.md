@@ -13,7 +13,7 @@ Last updated: 2026-08-11 (§3 answered; niche recommended in `docs/01-research.m
 |---|---|
 | Budget | ~$25/year (domain). $0/month recurring software. |
 | Time available | Under 5 hours/week (~20 hrs/month) |
-| Buyer geography | Audience US-primary, EU-compliant. **Operator licensing jurisdiction outstanding** — see H-012 |
+| Buyer geography | Audience US/global dentists. Operator in **Kiribati**, no offshore account — see `decisions/0004` |
 | Realistic output | 1–2 original money pages per month |
 
 ## 2. Where the hours go
@@ -63,8 +63,13 @@ project toward writing for professional peers rather than for patients.
 ## 5. Targets and kill criteria
 
 - **Month 6** — site live on own domain, ≥2 programs approved, 6+ original pages, ≥300
-  monthly visits, **≥1 commission of any size**. The first commission matters far more
-  than its value: it proves the click → subID → attribution chain works end to end.
+  monthly visits, **≥1 commission recorded in a network dashboard**.
+
+  Note the wording change. The original milestone was "first commission of any size
+  *received*", but per `decisions/0004` a small commission cannot be withdrawn from
+  Kiribati — thresholds are $50–100 and inward wire fees run AUD 10–30. So the month-6 test
+  is that a commission *appears and is attributable to a page via subID*, which is what
+  actually proves the chain. Money reaching the bank is a later, larger milestone.
 - **Month 12** — ≥2,000 monthly visits, ≥$100/month.
 - **Kill/pivot gate at month 9** — under 500 monthly organic visits and zero commissions
   means the niche or the channel is wrong. Change one of them. Do not add features to
