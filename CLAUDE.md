@@ -55,6 +55,26 @@ optional and cannot be automated away.
 - **Verify each program's terms before shipping a redirect.** Some networks (Amazon among
   them) prohibit link cloaking or obscuring. Check, then build.
 
+## Clinical practitioner rules
+
+The operator is a registered dentist and oral surgeon of eleven years. That credential is
+the project's core asset and its main liability, and it outranks any revenue consideration.
+
+1. **Never place affiliate links in front of the operator's own patients.** Public
+   education is one thing; monetising a treating relationship is categorically different.
+2. **Disclose the financial interest prominently on every page.** The ADA Code of Ethics
+   requires a dentist presenting educational or scientific information to disclose any
+   monetary interest in products promoted — a duty that is arguably stricter than the FTC's
+   and is owed independently of it.
+3. **Prefer writing for professional peers over writing for patients.** The conflict of
+   interest largely does not arise in B2B, and the commercial and ethical incentives point
+   the same direction there.
+4. **Never let commission rate influence a clinical opinion.** In consumer oral care the
+   highest-paying products are disproportionately those of contested clinical value; where
+   revenue and clinical honesty conflict, the product does not get promoted at all.
+5. **A registration built over eleven years is worth more than this site will earn for
+   years.** When a judgement call is close, that arithmetic decides it.
+
 ## Stack
 
 | Layer | Choice | Why |

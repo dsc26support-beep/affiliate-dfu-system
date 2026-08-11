@@ -3,7 +3,7 @@
 The answers here drive every downstream decision. Sections marked **[OPERATOR]** can only
 be filled in by the human — they are not researchable.
 
-Last updated: 2026-08-11
+Last updated: 2026-08-11 (§3 answered; niche recommended in `docs/01-research.md`)
 
 ---
 
@@ -13,7 +13,7 @@ Last updated: 2026-08-11
 |---|---|
 | Budget | ~$25/year (domain). $0/month recurring software. |
 | Time available | Under 5 hours/week (~20 hrs/month) |
-| Buyer geography | Undecided — build US-primary, EU-compliant from day one |
+| Buyer geography | Audience US-primary, EU-compliant. **Operator licensing jurisdiction outstanding** — see H-012 |
 | Realistic output | 1–2 original money pages per month |
 
 ## 2. Where the hours go
@@ -26,32 +26,28 @@ Last updated: 2026-08-11
 | Weekly revenue CSV import + reading the dashboard | 1 |
 | Program applications / correspondence (front-loaded) | 2–4 |
 
-## 3. [OPERATOR] Unfair advantage — **NOT YET ANSWERED**
+## 3. Unfair advantage — **ANSWERED 2026-08-11**
 
-This is the single highest-leverage input in the project and the one input that cannot be
-researched. At under 5 hrs/week the niche **must** be one where existing knowledge supplies
-the first-hand originality for free. A niche requiring the purchase and testing of
-unfamiliar products is not viable at this time budget.
+- **Dentistry and oral surgery — 11 years in practice.** The dominant asset. A licensed
+  clinical credential is close to unique in affiliate marketing and is precisely the
+  first-hand experience Google's quality guidance rewards in health-adjacent content.
+- **Translation** — religious, IT security, and medical text. The medical strand compounds
+  with the clinical background.
+- **Web development pre-AI, plus an app built with Claude Code.** Removes implementation
+  from the critical path. Not monetisable on its own — that market is saturated — but it
+  means the binding constraint is clinical writing time, not build capacity.
+- **Fast learner.**
+- **Geopolitics** — people regularly ask for the operator's read. Genuine credibility, but
+  near-zero commercial intent. Scored and rejected in `docs/01-research.md`.
 
-- **Fields with real working knowledge** (professional, technical, personal):
-  > _to fill in_
+**Consequence.** The first-hand artifact required by `CLAUDE.md` is nearly free inside
+dentistry (equipment already owned, clinical opinion already formed) and expensive
+everywhere else. At 20 hrs/month that difference decides viability.
 
-- **People or organisations accessible that most affiliate operators cannot reach:**
-  > _to fill in_
-
-- **Tools/software/products already used heavily enough to review honestly:**
-  > _to fill in_
-
-- **Languages and regions serveable credibly:**
-  > _to fill in_
-
-- **Things already built, taught, or repeatedly asked for advice about:**
-  > _to fill in — usually the most productive question_
-
-Possible lead worth confirming or dismissing: the operator's other repository is a
-Kiribati health and medication-reminder app with caregiver alerts and a Kiribati
-translation sheet. That implies genuine access to Pacific health, offline-first mobile,
-or low-connectivity education contexts — the kind of edge research cannot invent.
+**Constraint discovered alongside it.** Professional-conduct rules — ADA Code of Ethics
+disclosure duties, state/national dental board advertising rules, FTC — materially limit
+what a practising clinician may monetise. See `docs/01-research.md`. This pushes the
+project toward writing for professional peers rather than for patients.
 
 ## 4. Traffic strategy
 

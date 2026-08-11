@@ -9,13 +9,17 @@ Status: `BLOCKING` (work is stopped) · `SOON` (needed next phase) · `LATER` ·
 
 ## BLOCKING
 
-### H-001 — Answer the unfair-advantage section of the brief
-**Blocks:** Phase 1 (all of it)
-**Effort:** ~20 minutes
-Fill in §3 of `docs/00-brief.md`. Nothing downstream can start without it: the niche
-research is weighted heavily toward this, and at under 5 hrs/week the niche has to be one
-where existing knowledge makes the first-hand originality free rather than expensive.
-The most productive prompt is usually "what have people repeatedly asked my advice about?"
+### H-012 — Confirm licensing jurisdiction and check its advertising rules
+**Blocks:** Phase 2
+**Effort:** ~45 minutes
+Which dental board or council holds your registration? It determines which advertising and
+endorsement rules apply, and they vary considerably. Also confirm whether that regulator
+permits a registered dentist to run affiliate content at all, and under what disclosure
+terms. This is the one item where getting it wrong costs more than the site earns — an
+eleven-year registration is worth categorically more than the affiliate income.
+
+Secondary: your own country of residence affects affiliate network eligibility and payout
+method, separately from where your audience is.
 
 ---
 
@@ -79,4 +83,5 @@ history and inbound links. Best done once the niche is chosen.
 
 ## DONE
 
-_(nothing yet)_
+### H-001 — Answer the unfair-advantage section of the brief ✅ 2026-08-11
+Answered. Recorded in `docs/00-brief.md` §3; drove `docs/01-research.md`.

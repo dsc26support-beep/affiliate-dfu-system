@@ -6,12 +6,15 @@ decision log, and the phase prompts. The site itself is not built yet.
 
 ## Status
 
-**Phase 0 — scaffolding complete. Phase 1 blocked.**
+**Phase 1 complete — awaiting niche decision. Phase 2 blocked on H-012.**
 
-Phase 1 (niche research) cannot start until the operator answers §3 of
-[`docs/00-brief.md`](docs/00-brief.md) — see [H-001](docs/human-queue.md). At this time
-budget the niche has to be one where existing knowledge supplies the first-hand
-originality for free, so that answer is a genuine prerequisite rather than a formality.
+[`docs/01-research.md`](docs/01-research.md) scores six niches and recommends **clinical
+equipment and ergonomics for practising dentists**, with bruxism/TMJ as fallback. The
+operator is a dentist and oral surgeon of eleven years, which is the asset the whole
+strategy turns on.
+
+Phase 2 needs the licensing jurisdiction first ([H-012](docs/human-queue.md)) — it
+determines which dental board's advertising and endorsement rules apply.
 
 ## Where things are
 
@@ -21,6 +24,7 @@ originality for free, so that answer is a genuine prerequisite rather than a for
 | [`docs/00-brief.md`](docs/00-brief.md) | Constraints, targets, kill criteria, phase plan |
 | [`docs/human-queue.md`](docs/human-queue.md) | Things only the operator can do |
 | [`docs/decisions/`](docs/decisions/) | Decisions that would be expensive to reverse |
+| [`docs/01-research.md`](docs/01-research.md) | Phase 1: niche scoring and recommendation |
 | [`prompts/`](prompts/) | One small prompt per phase — paste at session start |
 
 ## The three constraints that shape everything
