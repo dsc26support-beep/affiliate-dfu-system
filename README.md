@@ -6,15 +6,20 @@ decision log, and the phase prompts. The site itself is not built yet.
 
 ## Status
 
-**Phase 1 complete — awaiting niche decision. Phase 2 blocked on H-012.**
+**Phase 2 complete — gate not yet cleared. Phase 3 blocked on H-013.**
 
-[`docs/01-research.md`](docs/01-research.md) scores six niches and recommends **clinical
-equipment and ergonomics for practising dentists**, with bruxism/TMJ as fallback. The
-operator is a dentist and oral surgeon of eleven years, which is the asset the whole
-strategy turns on.
+Niche chosen: **clinical equipment and ergonomics for practising dentists**. The operator
+is a dentist and oral surgeon of eleven years, which is the asset the whole strategy turns
+on.
 
-Phase 2 needs the licensing jurisdiction first ([H-012](docs/human-queue.md)) — it
-determines which dental board's advertising and endorsement rules apply.
+[`docs/02-approval-path.md`](docs/02-approval-path.md) found that **no loupe manufacturer
+runs an affiliate programme**, so the strategy now separates the traffic layer (ergonomics
+and magnification, where the operator's experience is irreplaceable) from the money layer
+(B2B software with recurring commissions, plus accessories). Recurring beats one-off here,
+so this is arguably a better outcome than the original thesis.
+
+Blocked on [H-013](docs/human-queue.md): whether the operator can access a bank account
+outside the Pacific. That single answer decides whether commissions can be received at all.
 
 ## Where things are
 
@@ -25,6 +30,7 @@ determines which dental board's advertising and endorsement rules apply.
 | [`docs/human-queue.md`](docs/human-queue.md) | Things only the operator can do |
 | [`docs/decisions/`](docs/decisions/) | Decisions that would be expensive to reverse |
 | [`docs/01-research.md`](docs/01-research.md) | Phase 1: niche scoring and recommendation |
+| [`docs/02-approval-path.md`](docs/02-approval-path.md) | Phase 2: payout, regulator, programme gates |
 | [`prompts/`](prompts/) | One small prompt per phase — paste at session start |
 
 ## The three constraints that shape everything

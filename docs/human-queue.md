@@ -9,17 +9,31 @@ Status: `BLOCKING` (work is stopped) · `SOON` (needed next phase) · `LATER` ·
 
 ## BLOCKING
 
-### H-012 — Confirm licensing jurisdiction and check its advertising rules
-**Blocks:** Phase 2
-**Effort:** ~45 minutes
-Which dental board or council holds your registration? It determines which advertising and
-endorsement rules apply, and they vary considerably. Also confirm whether that regulator
-permits a registered dentist to run affiliate content at all, and under what disclosure
-terms. This is the one item where getting it wrong costs more than the site earns — an
-eleven-year registration is worth categorically more than the affiliate income.
+### H-013 — Confirm country, regulator, and above all your banking access
+**Blocks:** Phase 3 (everything)
+**Effort:** ~30 minutes
 
-Secondary: your own country of residence affects affiliate network eligibility and payout
-method, separately from where your audience is.
+Three questions, in order of how much they matter:
+
+1. **Do you hold, or can you open, a bank account outside the Pacific** — Australian, NZ,
+   US or UK? This is the decisive one. Such an account collapses the entire payout problem
+   and makes every programme reachable. Without one, and if you are in Kiribati rather than
+   Fiji, no confirmed rail was found and the business model may not be workable as designed.
+2. **Which country holds your registration**, exactly? Payoneer supports Fiji; Kiribati was
+   not found in its supported list. ShareASale blocks Vanuatu but not Fiji, Kiribati or PNG.
+3. **Do you hold registration in a second jurisdiction?** A UK, Australian or NZ
+   registration would import that regulator's stricter advertising rules regardless of
+   where you practise.
+
+### H-014 — Email two loupe manufacturers about direct partnership
+**Blocks:** nothing, but materially improves the monetisation picture
+**Effort:** ~20 minutes
+
+No published affiliate programme was found for LumaDent, Ultralight Optics, SurgiTel or
+Orascoptic. Direct B2B arrangements are frequently unpublished and are often granted to
+credentialled clinicians precisely because the endorsement is worth more. Worth two emails
+introducing yourself as a practising oral surgeon of eleven years planning independent
+comparison content. A "no" costs nothing; a "yes" changes the economics of the niche.
 
 ---
 
@@ -30,12 +44,15 @@ method, separately from where your audience is.
 **Effort:** 5 minutes
 Default if unanswered: build US-primary with EU-compliant consent handling from day one.
 
-### H-003 — Buy the domain
-**Blocks:** Phase 3
+### H-003 — Buy the domain **and set up an email address on it**
+**Blocks:** Phase 3, and ShareASale registration specifically
 **Effort:** ~30 minutes · **Cost:** ~$12/year
-Wait until the niche is chosen in Phase 1 so the name fits. Cloudflare Registrar sells at
-cost with no first-year markup and no renewal jump, and keeps DNS in the same place as
-hosting.
+Niche is now chosen, so the name can be picked. Cloudflare Registrar sells at cost with no
+first-year markup and no renewal jump, and keeps DNS alongside hosting.
+
+Upgraded from SOON: ShareASale requires a business email on your own domain and will not
+accept a Gmail address (`VERIFIED`). Cloudflare Email Routing forwards a domain address to
+your existing inbox for free, so this adds no cost.
 
 ### H-004 — Create the Cloudflare account and connect the GitHub repo
 **Blocks:** Phase 3
@@ -85,3 +102,7 @@ history and inbound links. Best done once the niche is chosen.
 
 ### H-001 — Answer the unfair-advantage section of the brief ✅ 2026-08-11
 Answered. Recorded in `docs/00-brief.md` §3; drove `docs/01-research.md`.
+
+### H-012 — Confirm licensing jurisdiction ✅ 2026-08-11
+Answered: Pacific region. Superseded by H-013, which narrows to the specific country and
+the banking question that actually governs viability.
